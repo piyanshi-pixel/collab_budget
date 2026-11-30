@@ -3,8 +3,8 @@ pipeline {
     agent any
 
     environment {
-        PHP_EXE = 'D:\\Priya\\softwares\\php\\php.exe'
-        DEPLOY_DIR = 'D:\\Xampp1\\htdocs\\collab-budget'
+        PHP_EXE = 'C:\\xampp\\php\\php.exe'
+        DEPLOY_DIR = 'C:\\xampp\\htdocs\\collab-budget'
     }
 
     stages {
@@ -12,7 +12,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/raj123raj/collab_budget.git'
+                    url: 'https://github.com/piyanshi-pixel/collab_budget.git'
             }
         }
 
